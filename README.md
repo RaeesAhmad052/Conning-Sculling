@@ -1,2 +1,2 @@
 # Conning-Sculling
-A repository containing the algorithm Conning &amp; Sculling
+A repository containing the algorithm for Conning &amp; Sculling
